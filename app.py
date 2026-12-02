@@ -6,14 +6,23 @@ app = Flask(__name__)
 def calculate_total(prices):
     return sum(prices)
 
-def discount():
+
+def discount(total, code=""):
     if code == "UwU":
-        return round(total * 0.8 , 2)
-    return total
+        return round(total * 0.8, 2)
+    return round(total, 2)
+
 
 @app.route("/")
 def home():
     return jsonify(message="Test MSG json")
+
+
+@app.route("/checkout")
+def checkout():
+    subtotal = calculate_total([100, 50])
+    final_total = discount(subtotal, code="UwU")
+    return jsonify(subtotal=subtotal, final_total=final_total)
 
 
 if __name__ == "__main__":
