@@ -1,6 +1,5 @@
-import os #update the import
-print("MOD\n");
-
+#import os #error declared but never used. 
+#print("MOD\n") 
 from flask import Flask, jsonify
 
 app = Flask(__name__)
