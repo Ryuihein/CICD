@@ -22,7 +22,7 @@ def home():
 def checkout():
     subtotal = calculate_total([100, 50])
     final_total = discount(subtotal, code="UwU")
-    print("UwU patch\n")
+    print(">>>UwU patch\n")
     return jsonify(subtotal=subtotal, final_total=final_total)
 
 
