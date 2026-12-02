@@ -1,3 +1,6 @@
+import os #update the import
+print("MOD\n");
+
 from flask import Flask, jsonify
 
 app = Flask(__name__)
